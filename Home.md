@@ -28,5 +28,5 @@ Also available via [p6doc](https://docs.perl6.org/programs/02-reading-docs).
 |[Slider](https://github.com/Garland-g/perl6-libui/wiki/Slider)|A draggable slider for choosing a value in a range|
 |[Spinbox](https://github.com/Garland-g/perl6-libui/wiki/Spinbox)|A numerical input with a minimum and maximum range|
 |[Tab](https://github.com/Garland-g/perl6-libui/wiki/Tab)|A set named tabs for placing items in|
-|[Window](https://github.com/Garland-g/perl6-libui/wiki/Window)|Contains all the other widgets, cannot be embedded in a container|
+|[Window](https://github.com/Garland-g/perl6-libui/wiki/Window)|Contains any other widget, cannot be embedded in a container|
 |[VBox, HBox](https://github.com/Garland-g/perl6-libui/wiki/Box)|A vertical or horizontal box for grouping items|
