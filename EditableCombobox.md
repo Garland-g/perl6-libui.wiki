@@ -20,6 +20,6 @@ Returns the currently selected text.
 
 Sets the text field of the currently selected item to $text.
 
-`changed() returns Supply`
+`changed() returns [Supply](https://docs.perl6.org/type/Supply)`
 
 Returns a Supply. An event is emitted whenever a new item is selected.
