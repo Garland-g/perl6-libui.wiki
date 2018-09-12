@@ -17,4 +17,4 @@ Sets the label.
 
 `clicked() returns Supply`
 
-Returns a Supply. An event is emitted whenever the button is pressed.
+Returns a [Supply](https://docs.perl6.org/type/Supply). An event is emitted whenever the button is pressed.
