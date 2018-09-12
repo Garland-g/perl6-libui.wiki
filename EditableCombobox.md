@@ -1,4 +1,7 @@
 ## Libui::EditableCombobox
+
+A combobox that can be edited by the end user.
+
 ### Methods
 
 `new()`
