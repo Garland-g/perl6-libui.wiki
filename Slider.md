@@ -6,7 +6,7 @@ A slider to select a number inside a given range.
 
 `new(Int $min, Int $max)`
 
-Create a new Spinbox.
+Create a new Slider.
 
 `value() returns int32`
 
