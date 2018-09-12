@@ -8,7 +8,7 @@ Creates a new Libui::Combobox.
 
 `append(Str $text)`
 
-Adds another row to the Combobox containing $text.
+Adds another row containing $text to the Combobox.
 
 `selected() returns uint32`
 
