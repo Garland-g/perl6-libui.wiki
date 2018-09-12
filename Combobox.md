@@ -1,5 +1,7 @@
 ## Libui::Combobox
 
+A standard combobox.
+
 ### Methods
 
 `new()`
