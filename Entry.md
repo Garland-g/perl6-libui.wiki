@@ -6,7 +6,7 @@ A text field to input and display text.
 
 `new()`
 
-Creates a Entry.
+Creates an Entry.
 
 `text() returns Str`
 
