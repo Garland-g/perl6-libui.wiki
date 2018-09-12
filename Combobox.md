@@ -1,0 +1,23 @@
+## Libui::Combobox
+
+### Methods
+
+`new()`
+
+Creates a new Libui::Combobox.
+
+`append(Str $text)`
+
+Adds another row to the Combobox containing $text.
+
+`selected() returns uint32`
+
+Returns the number of the row of selected text.
+
+`selected(UInt $n)` or `set-selected(uint32 $n)`
+
+Sets the selected row to the given value.
+
+`changed() returns Supply`
+
+Returns a Supply. An event is emitted any time the selection is changed.
