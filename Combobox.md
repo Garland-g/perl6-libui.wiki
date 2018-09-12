@@ -22,4 +22,4 @@ Sets the selected row to the given value.
 
 `changed() returns Supply`
 
-Returns a Supply. An event is emitted any time the selection is changed.
+Returns a Supply. An event is emitted whenever the selection is changed.
