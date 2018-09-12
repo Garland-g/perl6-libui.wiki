@@ -1,20 +1,19 @@
 ## Libui::Button
 
+A standard button.
+
 ### Methods
 `new(Str :$label)`
 
 Creates a new Libui::Button.
 
-
 `text() returns Str`
 
 Returns the label.
 
-
 `text(Str $label)` or `set-text(Str $label)`
 
 Sets the label.
-
 
 `clicked() returns Supply`
 
