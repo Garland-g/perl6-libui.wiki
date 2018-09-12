@@ -22,4 +22,4 @@ Sets the text field of the currently selected item to $text.
 
 `changed() returns Supply`
 
-Returns a Supply. An event is emitted any time a new item is selected.
+Returns a Supply. An event is emitted whenever a new item is selected.
