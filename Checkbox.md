@@ -18,7 +18,7 @@ Sets the text of the Checkbox.
 
 `toggled() returns Supply`
 
-Returns a Supply. An event is emitted whenever the Checkbox is toggled.
+Returns a [Supply](https://docs.perl6.org/type/Supply). An event is emitted whenever the Checkbox is toggled.
 
 `checked() returns int32`
 
