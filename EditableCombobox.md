@@ -1,0 +1,22 @@
+## Libui::EditableCombobox
+### Methods
+
+`new()`
+
+Creates a new EditableCombobox.
+
+`append(Str $text)`
+
+Adds another row containing $text to the Combobox.
+
+`text() returns Str`
+
+Returns the currently selected text.
+
+`set-text(Str $text)` or `text(Str $text)`
+
+Sets the text field of the currently selected item to $text.
+
+`changed() returns Supply`
+
+Returns a Supply. An event is emitted any time a new item is selected.
