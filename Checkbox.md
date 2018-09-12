@@ -1,5 +1,7 @@
 ## Libui::Checkbox
 
+A standard checkbox.
+
 ### Methods
 
 `new(Str $text)`
@@ -25,4 +27,3 @@ Returns 0 if not checked, and returns 1 if checked.
 `set-checked(int32 $checked)` or `checked(Int $checked)`
 
 Sets the state of the checkbox. 0 means not checked, and 1 means checked.
-
