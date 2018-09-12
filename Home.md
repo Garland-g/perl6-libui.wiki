@@ -21,7 +21,7 @@ Also available via [p6doc](https://docs.perl6.org/programs/02-reading-docs).
 |[Label](https://github.com/Garland-g/perl6-libui/wiki/Label)|Displays a single line of text|
 |[Menu](https://github.com/Garland-g/perl6-libui/wiki/Menu)|Creates a single column of an application menu|
 |[MultilineEntry](https://github.com/Garland-g/perl6-libui/wiki/MultilineEntry)|An entry that allows multiple lines|
-|[Time and Date Choosers](https://github.com/Garland-g/perl6-libui/wiki/DateTimeChooser)|Allows choosing of a date and/or time|
+|[Time and Date Pickers](https://github.com/Garland-g/perl6-libui/wiki/DateTimePicker)|Allows choosing of a date and/or time|
 |[ProgressBar](https://github.com/Garland-g/perl6-libui/wiki/ProgressBar)|Displays a progress bar|
 |[RadioButton](https://github.com/Garland-g/perl6-libui/wiki/RadioButton)|A set of radio buttons|
 |[Separator](https://github.com/Garland-g/perl6-libui/wiki/Separator)|A simple vertical or horizontal separator|
