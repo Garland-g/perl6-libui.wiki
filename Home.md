@@ -1,30 +1,30 @@
-## Libui Widgets
+## Perl 6 Nativecall Binding to [Libui](https://github.com/andlabs/libui)
 
-<table class="pod-table">
-<thead><tr>
-<th>Widget</th> <th>Description</th>
-</tr></thead>
-<tbody>
-<tr> <td>Button</td> <td>A simple button with a label and a callback</td> </tr> 
-<tr> <td>Checkbox</td> <td>A checkbox with a label and a callback</td> </tr> 
-<tr> <td>Combobox</td> <td>A simple combobox with a callback</td> </tr> 
-<tr> <td>ColorButton</td> <td>A button for selecting a color</td> </tr> 
-<tr> <td>EditableCombobox</td> <td>A combobox that can be edited</td> </tr> 
-<tr> <td>Entry</td> <td>Text input, can be disabled</td> </tr> 
-<tr> <td>FontButton</td> <td>A button for selecting a font (Incomplete: Cannot set programmatically)</td> </tr> <tr> <td>Form</td> <td>A container that takes labels for its contents</td> </tr> 
-<tr> <td>Grid</td> <td>A container that aligns widgets for window design</td> </tr> 
-<tr> <td>Group</td> <td>A container that provides a title for a set of items</td> </tr> 
-<tr> <td>Label</td> <td>Displays a single line of text</td> </tr> 
-<tr> <td>Menu</td> <td>Creates a single column of an application menu</td> </tr> 
-<tr> <td>MultilineEntry</td> <td>An entry that allows multiple lines</td> </tr> 
-<tr> <td>Time and Date Choosers</td> <td>Allows choosing of a date and/or time</td> </tr> 
-<tr> <td>ProgressBar</td> <td>Displays a progress bar</td> </tr> 
-<tr> <td>RadioButton</td> <td>A set of radio buttons with a callback</td> </tr> 
-<tr> <td>Separator</td> <td>A simple vertical or horizontal separator</td> </tr> 
-<tr> <td>Slider</td> <td>A draggable slider for choosing a value in a range</td> </tr> 
-<tr> <td>Spinbox</td> <td>A numerical input with a minimum and maximum range</td> </tr> 
-<tr> <td>Tab</td> <td>A set named tabs for placing items in</td> </tr> 
-<tr> <td>Window</td> <td>Contains all the other widgets, cannot be embedded in a container</td> </tr> 
-<tr> <td>VBox, HBox</td> <td>A vertical or horizontal box for grouping items</td> </tr>
-</tbody>
-</table>
+Provides an object-oriented interface to Libui.
+
+## Widgets
+
+|Widget| Description |
+|--------|--------------|
+|[Button](https://github.com/Garland-g/perl6-libui/wiki/Button) | A simple button with a label and a callback| 
+|[Checkbox](https://github.com/Garland-g/perl6-libui/wiki/Checkbox)|A checkbox with a label and a callback|
+|[Combobox](https://github.com/Garland-g/perl6-libui/wiki/Combobox) | A simple combobox with a callback|
+|[ColorButton](https://github.com/Garland-g/perl6-libui/wiki/ColorButton)|A button for selecting a color|
+|[EditableCombobox](https://github.com/Garland-g/perl6-libui/wiki/EditableCombobox)|A combobox that can be edited|
+|[Entry](https://github.com/Garland-g/perl6-libui/wiki/Entry)|Text input, can be disabled|
+|[FontButton](https://github.com/Garland-g/perl6-libui/wiki/FontButton)|A button for selecting a font (Incomplete: Cannot set programmatically)|
+|[Form](https://github.com/Garland-g/perl6-libui/wiki/Form)|A container that takes labels for its contents|
+|[Grid](https://github.com/Garland-g/perl6-libui/wiki/Grid)|A container that aligns widgets for window design| 
+|[Group](https://github.com/Garland-g/perl6-libui/wiki/Group)|A container that provides a title for a set of items|
+|[Label](https://github.com/Garland-g/perl6-libui/wiki/Label)|Displays a single line of text|
+|[Menu](https://github.com/Garland-g/perl6-libui/wiki/Menu)|Creates a single column of an application menu|
+|[MultilineEntry](https://github.com/Garland-g/perl6-libui/wiki/MultilineEntry)|An entry that allows multiple lines|
+|[Time and Date Choosers](https://github.com/Garland-g/perl6-libui/wiki/DateTimeChooser)|Allows choosing of a date and/or time|
+|[ProgressBar](https://github.com/Garland-g/perl6-libui/wiki/ProgressBar)|Displays a progress bar|
+|[RadioButton](https://github.com/Garland-g/perl6-libui/wiki/RadioButton)|A set of radio buttons with a callback|
+|[Separator](https://github.com/Garland-g/perl6-libui/wiki/Separator)|A simple vertical or horizontal separator|
+|[Slider](https://github.com/Garland-g/perl6-libui/wiki/Slider)|A draggable slider for choosing a value in a range|
+|[Spinbox](https://github.com/Garland-g/perl6-libui/wiki/Spinbox)|A numerical input with a minimum and maximum range|
+|[Tab](https://github.com/Garland-g/perl6-libui/wiki/Tab)|A set named tabs for placing items in|
+|[Window](https://github.com/Garland-g/perl6-libui/wiki/Window)|Contains all the other widgets, cannot be embedded in a container|
+|[VBox, HBox](https://github.com/Garland-g/perl6-libui/wiki/Box)|A vertical or horizontal box for grouping items|
