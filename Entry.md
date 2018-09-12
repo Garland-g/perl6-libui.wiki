@@ -18,7 +18,7 @@ Sets the text content of the Entry.
 
 `changed() returns Supply`
 
-Returns a Supply. An event is emitted whenever the text is changed.
+Returns a [Supply](https://docs.perl6.org/type/Supply). An event is emitted whenever the text is changed.
 
 `read-only() returns int32`
 
