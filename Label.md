@@ -2,7 +2,7 @@
 
 A label for displaying text
 
-###Methods
+### Methods
 
 `new(Str $text)`
 
