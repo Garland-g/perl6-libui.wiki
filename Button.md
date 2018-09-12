@@ -1,6 +1,6 @@
 ## Libui::Button
 
-A standard button.
+A button with a label.
 
 ### Methods
 `new(Str :$label)`
