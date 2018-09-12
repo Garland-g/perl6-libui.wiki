@@ -1,0 +1,33 @@
+## Libui::Tab
+
+A set of named pages for placing items in.
+
+### Methods
+
+`new()`
+
+Creates a Tab.
+
+`append(Str $name, Libui::Control $control)`
+
+Appends a new page and places the widget $control inside it.
+
+`insert(Str $name, int32 $before, Libui::Control $control)`
+
+Inserts a new page into slot $before and places the widget $control inside it.
+
+`delete-item(int32 $page)`
+
+Deletes the page in slot $page.
+
+`pages() returns int32`
+
+Returns the number of pages.
+
+`margined(Int $page) returns int32`
+
+Returns the margined property of page $page.
+
+`set-margined(int32 $page, int32 $margined)` or `margined(Int $page, Int $margined)`
+
+Sets the margined property of page $page.
