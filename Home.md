@@ -2,6 +2,8 @@
 
 Provides an object-oriented interface to Libui.
 
+Also available via [p6doc](https://docs.perl6.org/programs/02-reading-docs).
+
 ## Widgets
 
 |Widget| Description |
