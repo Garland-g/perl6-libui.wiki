@@ -6,7 +6,7 @@ A text field to input and display text.
 
 `new()`
 
-Creates a Libui::Entry.
+Creates a Entry.
 
 `text() returns Str`
 
