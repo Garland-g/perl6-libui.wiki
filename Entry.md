@@ -18,7 +18,7 @@ Sets the text content of the Entry.
 
 `changed() returns Supply`
 
-Returns a Supply. An event is emitted any time the text is changed.
+Returns a Supply. An event is emitted whenever the text is changed.
 
 `read-only() returns int32`
 
