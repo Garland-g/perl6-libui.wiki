@@ -3,19 +3,19 @@
 ### Methods
 `new(Str :$label)`
 
-Creates a new Libui::Button
+Creates a new Libui::Button.
 
 
 `text() returns Str`
 
-Returns the label
+Returns the label.
 
 
 `text(Str $label)` or `set-text(Str $label)`
 
-Sets the label
+Sets the label.
 
 
 `clicked() returns Supply`
 
-Returns a Supply. An event is emitted any time the button is pressed
+Returns a Supply. An event is emitted any time the button is pressed.
