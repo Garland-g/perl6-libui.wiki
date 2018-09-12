@@ -4,6 +4,8 @@ Creates a menubar. Must be fully finished creating the menu before creating the 
 
 Order is important. To create a single Menu e.g. "File", create a Libui::Menu with the name "File". Each new Menu created will be added to the right of the most recently created menu.
 
+Almost all of the Menu methods return [MenuItems](https://github.com/Garland-g/perl6-libui/wiki/MenuItem)
+
 Example:
 
     Libui::Init();
