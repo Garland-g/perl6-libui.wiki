@@ -6,9 +6,9 @@ Provides an object-oriented interface to Libui.
 
 |Widget| Description |
 |--------|--------------|
-|[Button](https://github.com/Garland-g/perl6-libui/wiki/Button) | A simple button with a label and a callback| 
-|[Checkbox](https://github.com/Garland-g/perl6-libui/wiki/Checkbox)|A checkbox with a label and a callback|
-|[Combobox](https://github.com/Garland-g/perl6-libui/wiki/Combobox) | A simple combobox with a callback|
+|[Button](https://github.com/Garland-g/perl6-libui/wiki/Button) | A button with a label| 
+|[Checkbox](https://github.com/Garland-g/perl6-libui/wiki/Checkbox)|A checkbox with a label|
+|[Combobox](https://github.com/Garland-g/perl6-libui/wiki/Combobox) | A simple combobox|
 |[ColorButton](https://github.com/Garland-g/perl6-libui/wiki/ColorButton)|A button for selecting a color|
 |[EditableCombobox](https://github.com/Garland-g/perl6-libui/wiki/EditableCombobox)|A combobox that can be edited|
 |[Entry](https://github.com/Garland-g/perl6-libui/wiki/Entry)|Text input, can be disabled|
@@ -21,7 +21,7 @@ Provides an object-oriented interface to Libui.
 |[MultilineEntry](https://github.com/Garland-g/perl6-libui/wiki/MultilineEntry)|An entry that allows multiple lines|
 |[Time and Date Choosers](https://github.com/Garland-g/perl6-libui/wiki/DateTimeChooser)|Allows choosing of a date and/or time|
 |[ProgressBar](https://github.com/Garland-g/perl6-libui/wiki/ProgressBar)|Displays a progress bar|
-|[RadioButton](https://github.com/Garland-g/perl6-libui/wiki/RadioButton)|A set of radio buttons with a callback|
+|[RadioButton](https://github.com/Garland-g/perl6-libui/wiki/RadioButton)|A set of radio buttons|
 |[Separator](https://github.com/Garland-g/perl6-libui/wiki/Separator)|A simple vertical or horizontal separator|
 |[Slider](https://github.com/Garland-g/perl6-libui/wiki/Slider)|A draggable slider for choosing a value in a range|
 |[Spinbox](https://github.com/Garland-g/perl6-libui/wiki/Spinbox)|A numerical input with a minimum and maximum range|
