@@ -6,6 +6,8 @@ Also available via [p6doc](https://docs.perl6.org/programs/02-reading-docs).
 
 ## Widgets
 
+Every widget is a Libui::Control. Any method that needs a Libui::Control will accept any of these widgets.
+
 |Widget| Description |
 |--------|--------------|
 |[Button](https://github.com/Garland-g/perl6-libui/wiki/Button) | A button with a label| 
