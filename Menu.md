@@ -20,6 +20,9 @@ Example:
     my Libui::Menu $help .= new("Help");
     my Libui::MenuItem $help-item = $help.append-item("Help");
     my Libui::MenuItem $about = $help.append-about-item;
+    
+    my Libui::App $app .= new("Application");
+    ...
 
 This will create:
 * "File" menu with "Open", "Save", and "Quit" items
