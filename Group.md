@@ -16,7 +16,7 @@ Gets the title of the Group.
 
 Sets the title of the Group.
 
-`set-child(Libui::Control $control)`
+`set-child(Libui::Control $control)` or `set-content(Libui::Control $control)`
 
 Sets $control as the child of the Group.
 
