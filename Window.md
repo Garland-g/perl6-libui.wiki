@@ -24,10 +24,11 @@ Sets the title of the window.
 
 `width()`
 
-Returns the width of the Window. Returns 1 until [show()](https://github.com/Garland-g/perl6-libui/wiki/Control) is run.
+Returns the width of the Window. Returns 1 until [show()](https://github.com/Garland-g/perl6-libui/wiki/Control#safe-methods) is run on the Window.
+
 `height()`
 
-Returns the height of the Window. Returns 1 until [show()](https://github.com/Garland-g/perl6-libui/wiki/Control) is run.
+Returns the height of the Window. Returns 1 until [show()](https://github.com/Garland-g/perl6-libui/wiki/Control#safe-methods) is run on the Window.
 
 `set-content-size(int32 $width, int32 $height)`
 
