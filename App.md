@@ -1,6 +1,6 @@
 ## Libui::App
 
-App facilitates the creation of a GUI application with Libui, providing methods to `run()` and `quit()` an application.
+App facilitates the creation of a GUI application with Libui, providing methods to `run()` and `exit()` an application.
 
 ### Methods
 
