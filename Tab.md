@@ -8,7 +8,7 @@ A set of named pages for placing items in.
 
 Creates a Tab.
 
-`append(Str $name, Libui::Control $control)`
+`set-content(Str $name, Libui::Control $control)` or`append(Str $name, Libui::Control $control)`
 
 Appends a new page and places the widget $control inside it.
 
