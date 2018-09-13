@@ -1,0 +1,51 @@
+## Libui::Control
+
+The role that all widgets inherit from. Contains several utility methods common to all controls.
+
+The methods `show()`, `hide()`, `visible()`, `enable()`, `disable()`, and `enabled()` are safe for general use. The rest expose underlying C representations, with all the danger that brings.
+
+### Methods
+
+`Control() returns uiControl`
+
+Returns the underlying CStruct cast as a uiControl.
+
+`destroy()`
+
+Destroys the C representation of the Control
+
+`parent()`
+
+Returns the C representation of the parent of the Control.
+
+`set-parent(Libui::Control $control)` or `parent(Libui::Control $control)`
+
+Sets the parent of the Control.
+
+`top-level() returns int32`
+
+Returns the value of the top-level property of the Control. Windows are top-level.
+
+`visible() returns int32`
+
+Returns the value of the visible property of the Control.
+
+`show()`
+
+Makes the Control visible.
+
+`hide()`
+
+Makes the Control invisible.
+
+`enabled() returns int32`
+
+Returns the value of the enabled property of the Control.
+
+`enable()`
+
+Enables the Control.
+
+`disable()`
+
+Disables the Control.
