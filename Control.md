@@ -2,7 +2,7 @@
 
 The role that all widgets inherit from. Contains several utility methods common to all controls.
 
-The methods `show()`, `hide()`, `visible()`, `enable()`, `disable()`, and `enabled()` are safe for general use. The rest expose underlying C representations, with all the danger that brings.
+The methods `show()`, `hide()`, `visible()`, `enable()`, `disable()`, `enabled()`, and `top-level()` are safe for general use. The rest expose underlying C representations, with all the danger that brings.
 
 ### Safe Methods
 
