@@ -70,7 +70,7 @@ Returns a [Supply](https://docs.perl6.org/Supply). An event is emitted whenever 
 
 Opens a native file chooser for opening files. Returns a Str that is the path to the chosen file.
 
-`save()`
+`save() returns Str`
 
 Opens a native file chooser for saving files. Returns a Str that is the path to the chosen file.
 
