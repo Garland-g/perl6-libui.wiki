@@ -1,14 +1,18 @@
-## Libui::App
+App
+===
+
+Libui::App
+----------
 
 App facilitates the creation of a GUI application with Libui, providing methods to `run()` and `exit()` an application.
 
 ### Methods
 
-`new(Str $title, Int $width = 640, Int $height = 480, Int $has-menubar = 1)` or `new(Libui::Window $window)`
+`new(Str $title, UInt $width = 640, UInt $height = 480, Bool(Int) $has-menubar = 1)` or `new(Libui::Window:D $window)`
 
 Creates a new App.
 
-`root()` or `window()`
+`root() returns Libui::Window ` or `window() returns Libui::Window`
 
 Returns the Window.
 
@@ -24,6 +28,7 @@ Runs the App. The method blocks the main thread. Other threads can be run, but L
 
 Closes the App, but does not terminate the program.
 
-`set-content(Libui::Control $control)`
+`set-content(Libui::Control:D $control)`
 
 Sets the content of the Window.
+
