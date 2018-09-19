@@ -1,3 +1,6 @@
+ColorButton
+===========
+
 Libui::ColorButton
 ------------------
 
@@ -36,3 +39,4 @@ Sets the R, G, B, and A values of the ColorButton.
 `changed() returns Supply`
 
 Returns a [Supply](https://docs.perl6.org/type/Supply). An event is emitted whenever the color is changed.
+
