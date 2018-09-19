@@ -1,4 +1,8 @@
-## Libui::Checkbox
+Checkbox
+========
+
+Libui::Checkbox
+---------------
 
 A standard checkbox.
 
@@ -20,10 +24,11 @@ Sets the text of the Checkbox.
 
 Returns a [Supply](https://docs.perl6.org/type/Supply). An event is emitted whenever the Checkbox is toggled.
 
-`checked() returns int32`
+`checked() returns Bool`
 
-Returns 0 if not checked, and returns 1 if checked.
+Returns True if checked.
 
-`set-checked(int32 $checked)` or `checked(Int $checked)`
+`set-checked(Bool:D(Int) $checked)` or `checked(Bool:D(Int) $checked)`
 
-Sets the state of the checkbox. 0 means not checked, and 1 means checked.
+Sets the checked state of the checkbox.
+
