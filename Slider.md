@@ -1,4 +1,8 @@
-## Libui::Slider
+Slider
+======
+
+Libui::Slider
+-------------
 
 A slider to select a number inside a given range.
 
@@ -8,14 +12,15 @@ A slider to select a number inside a given range.
 
 Create a new Slider.
 
-`value() returns int32`
+`value() returns Int`
 
 Returns the value of the Slider.
 
-`set-value(int32 $value)` or `value(Int $value)`
+`set-value(Int $value)` or `value(Int $value)`
 
 Sets the value of the Slider.
 
 `changed() returns Supply`
 
 Returns a Supply. An event is emitted whenever the value is changed.
+
