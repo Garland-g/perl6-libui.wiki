@@ -1,4 +1,8 @@
-## Libui::Control
+Control
+=======
+
+Libui::Control
+--------------
 
 The role that all widgets inherit from. Contains several utility methods common to all controls.
 
@@ -6,7 +10,7 @@ The methods `show()`, `hide()`, `visible()`, `enable()`, `disable()`, `enabled()
 
 ### Safe Methods
 
-`visible() returns int32`
+`visible() returns Bool`
 
 Returns the value of the visible property of the Control.
 
@@ -18,7 +22,7 @@ Makes the Control visible.
 
 Makes the Control invisible.
 
-`enabled() returns int32`
+`enabled() returns Bool`
 
 Returns the value of the enabled property of the Control.
 
@@ -30,7 +34,7 @@ Enables the Control.
 
 Disables the Control.
 
-`top-level() returns int32`
+`top-level() returns Bool`
 
 Returns the value of the top-level property of the Control. Only Windows are top-level.
 
@@ -51,3 +55,4 @@ Returns the C representation of the parent of the Control.
 `set-parent(Libui::Control $control)` or `parent(Libui::Control $control)`
 
 Sets the parent of the Control.
+
