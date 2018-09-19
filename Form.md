@@ -1,4 +1,8 @@
-## Libui::Form
+Form
+====
+
+Libui::Form
+-----------
 
 A container that assigns a label to each widget.
 
@@ -6,20 +10,21 @@ A container that assigns a label to each widget.
 
 `new()`
 
-Creates a Form.
+Create a Form.
 
-`append(Str $label, Libui::Control $control, int32 $stretchy)` or `set-content(Str $label, Libui::Control $control, int32 $stretchy)`
+`append(Str $label, Libui::Control $control, Bool:D(Int) $stretchy)` or `set-content(Str $label, Libui::Control $control, Bool:D(Int) $stretchy)`
 
 Appends a widget to the Form. Stretchy determines whether the widget should stretch to fill the available space or not.
 
-`delete-item(int32 $index)`
+`delete-item(UInt $index)`
 
 Deletes the widget at index $index.
 
-`padded() returns int32`
+`padded() returns Bool`
 
 Returns the value of the padded property.
 
-`set-padded(int32:D $padded)` or `padded(Int $padded)`
+`set-padded(Bool:D(Int) $padded)` or `padded(Bool:D(Int) $padded)`
 
 Sets the value of the padded property.
+
