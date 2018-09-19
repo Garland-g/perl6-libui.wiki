@@ -1,4 +1,8 @@
-## Libui::Label
+Label
+=====
+
+Libui::Label
+------------
 
 A label for displaying text
 
