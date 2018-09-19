@@ -1,4 +1,8 @@
-## Libui::Group
+Group
+=====
+
+Libui::Group
+------------
 
 A container that provides a title for a set of items. Can only have one child, which can be a container like a [Box](https://github.com/Garland-g/perl6-libui/wiki/Box).
 
@@ -20,11 +24,11 @@ Sets the title of the Group.
 
 Sets $control as the child of the Group.
 
-`margined() returns int32`
+`margined() returns Bool`
 
 Returns the value of the margined property.
 
-`set-margined(int32 $margined)` or `margined(Int $margined)`
+`set-margined(Bool:D(Int) $margined)` or `margined(Bool:D(Int) $margined)`
 
 Sets the value of the margined property.
 
