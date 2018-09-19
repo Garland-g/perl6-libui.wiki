@@ -1,4 +1,8 @@
-## Libui::MenuItem
+MenuItem
+========
+
+Libui::MenuItem
+---------------
 
 An item in a [Menu](https://github.com/Garland-g/perl6-libui/wiki/Menu). They can only be created by Menu methods.
 
@@ -16,10 +20,11 @@ Disables the MenuItem, preventing it from being clicked.
 
 Returns a [Supply](https://docs.perl6.org/type/Supply). An event is emitted whenever the MenuItem is clicked.
 
-`checked() returns int32`
+`checked() returns Bool`
 
-Returns 1 if the MenuItem is checked and 0 if it is unchecked.
+Returns True if the MenuItem is checked.
 
-`set-checked(int32 $checked)` or `checked(Int $checked)`
+`set-checked(Bool:D(Int) $checked)` or `checked(Bool:D(Int) $checked)`
 
 Sets the MenuItem's checked state.
+
