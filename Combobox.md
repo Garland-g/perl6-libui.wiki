@@ -1,4 +1,8 @@
-## Libui::Combobox
+Combobox
+========
+
+Libui::Combobox
+---------------
 
 A standard combobox.
 
@@ -8,18 +12,19 @@ A standard combobox.
 
 Creates a new Libui::Combobox.
 
-`append(Str $text)`
+`append(Str:D $text)`
 
-Adds another row containing $text to the Combobox.
+Adds another row to the Combobox containing $text.
 
-`selected() returns uint32`
+`selected() returns SSIZE_T`
 
 Returns the number of the row of selected text.
 
-`selected(UInt $n)` or `set-selected(uint32 $n)`
+`selected(SSIZE_T $n)` or `set-selected(SSIZE_T $n)`
 
 Sets the selected row to the given value.
 
 `changed() returns Supply`
 
 Returns a [Supply](https://docs.perl6.org/type/Supply). An event is emitted whenever the selection is changed.
+
