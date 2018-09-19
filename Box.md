@@ -1,4 +1,8 @@
-## Libui::HBox, Libui::VBox
+Box
+===
+
+Libui::HBox, Libui::VBox
+------------------------
 
 A box that holds several widgets. Both Vertical and Horizontal are available.
 
@@ -8,18 +12,19 @@ A box that holds several widgets. Both Vertical and Horizontal are available.
 
 Create a Box.
 
-`append(Libui::Control $control, int32 $stretchy)` or `set-content(Libui::Control $control, int32 $stretchy)`
+`append(Libui::Control:D $control, Bool:D(Int) $stretchy)` or `set-content(Libui::Control:D $control, Bool:D(Int) $stretchy)`
 
 Appends a widget to the Box. Stretchy determines whether the widget should stretch to fill the available space or not.
 
-`delete-item(int32:D $index)`
+`delete-item(UInt:D $index)`
 
 Deletes the widget at index $index.
 
-`padded() returns int32`
+`padded() returns Bool`
 
 Returns the value of the padded property.
 
-`set-padded(int32:D $padded)` or `padded(Int $padded)`
+`set-padded(Bool:D(Int) $padded)` or `padded(Bool:D(Int) $padded)`
 
 Sets the value of the padded property.
+
