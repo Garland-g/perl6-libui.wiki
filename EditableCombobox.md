@@ -1,4 +1,8 @@
-## Libui::EditableCombobox
+EditableCombobox
+================
+
+Libui::EditableCombobox
+-----------------------
 
 A combobox that can be edited by the end user.
 
@@ -8,7 +12,7 @@ A combobox that can be edited by the end user.
 
 Creates a new EditableCombobox.
 
-`append(Str $text)`
+`append(Str:D $text)`
 
 Adds another row containing $text to the Combobox.
 
@@ -16,10 +20,11 @@ Adds another row containing $text to the Combobox.
 
 Returns the currently selected text.
 
-`set-text(Str $text)` or `text(Str $text)`
+`set-text(Str:D $text)` or `text(Str:D $text)`
 
 Sets the text field of the currently selected item to $text.
 
 `changed() returns Supply`
 
 Returns a [Supply](https://docs.perl6.org/type/Supply). An event is emitted whenever a new item is selected.
+
