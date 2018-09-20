@@ -78,7 +78,7 @@ Returns the value of the padded property.
 
 Sets the value of the padded property.
 
-#### Alignment:
+#### [Alignment](https://github.com/Garland-g/perl6-libui/wiki/Types#align):
 
   * 0: Fill
 
@@ -88,7 +88,7 @@ Sets the value of the padded property.
 
   * 3: End
 
-#### Positioning:
+#### [Positioning](https://github.com/Garland-g/perl6-libui/wiki/Types#at):
 
   * 0: Left
 
