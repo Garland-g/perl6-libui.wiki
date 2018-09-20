@@ -12,7 +12,7 @@ A set of buttons where only one option can be chosen.
 
 Creates a new set of RadioButtons.
 
-`append(Str $text)`
+`append(Str:D $text)`
 
 Adds another RadioButton to the set.
 
@@ -28,5 +28,5 @@ Sets the selected RadioButton
 
 Returns a [Supply](https://docs.perl6.org/type/Supply). An event is emitted whenever the selected RadioButton changes.
 
-See [SSIZE_T](https://github.com/Garland-g/perl6-Libui/wiki/Types).
+See [SSIZE_T](https://github.com/Garland-g/perl6-Libui/wiki/Types#ssize_t).
 
