@@ -1,8 +1,8 @@
 MultilineEntry
 ==============
 
-Libui::MultilineEntry Libui::NonWrappingMultilineEntry
-------------------------------------------------------
+Libui::MultilineEntry, Libui::NonWrappingMultilineEntry
+-------------------------------------------------------
 
 An entry that spans multiple lines.
 
