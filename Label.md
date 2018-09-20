@@ -8,14 +8,15 @@ A label for displaying text
 
 ### Methods
 
-`new(Str $text)`
+`new(Str:D $text)`
 
-Creates a Libui::Label
+Creates a Label
 
 `text() returns Str`
 
 Returns the text content of the Label.
 
-`set-text(Str $text)` or `text(Str $text)`
+`set-text(Str:D $text)` or `text(Str:D $text)`
 
 Sets the text content of the Label.
+
