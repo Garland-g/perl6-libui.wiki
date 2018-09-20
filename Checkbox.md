@@ -8,7 +8,7 @@ A standard checkbox.
 
 ### Methods
 
-`new(Str $text)`
+`new(Str:D $text)`
 
 Creates a new Checkbox.
 
@@ -16,7 +16,7 @@ Creates a new Checkbox.
 
 Returns the text of the Checkbox.
 
-`set-text(Str $text)` or `text(Str $text)`
+`set-text(Str:D $text)` or `text(Str:D $text)`
 
 Sets the text of the Checkbox.
 
