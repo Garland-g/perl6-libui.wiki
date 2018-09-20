@@ -10,7 +10,7 @@ Cannot be placed into other controls.
 
 ### Methods
 
-`new(Str $title, Int $width = 640, Int $height = 480, Bool(Int) $has-menubar = 1)`
+`new(Str:D $title, Int $width = 640, Int $height = 480, Bool(Int) $has-menubar = 1)`
 
 Creates a window.
 
@@ -22,7 +22,7 @@ Sets the child widget of the Window.
 
 Returns the title of the Window.
 
-`set-title(Str $title)` or `title(Str $title)`
+`set-title(Str:D $title)` or `title(Str:D $title)`
 
 Sets the title of the window.
 
