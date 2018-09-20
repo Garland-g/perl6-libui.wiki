@@ -12,7 +12,7 @@ A container that assigns a label to each widget.
 
 Create a Form.
 
-`append(Str $label, Libui::Control $control, Bool:D(Int) $stretchy)` or `set-content(Str $label, Libui::Control $control, Bool:D(Int) $stretchy)`
+`append(Str:D $label, Libui::Control $control, Bool:D(Int) $stretchy)` or `set-content(Str:D $label, Libui::Control $control, Bool:D(Int) $stretchy)`
 
 Appends a widget to the Form. Stretchy determines whether the widget should stretch to fill the available space or not.
 
