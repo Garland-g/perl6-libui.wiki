@@ -12,11 +12,11 @@ A set of named pages for placing items in.
 
 Creates a Tab.
 
-`set-content(Str $name, Libui::Control $control` or `append(Str $name, Libui::Control $control)`
+`set-content(Str:D $name, Libui::Control $control` or `append(Str $name, Libui::Control $control)`
 
 Appends a new page and places the widget $control inside it.
 
-`insert(Str $name, UInt $before, Libui::Control $control)`
+`insert(Str:D $name, UInt $before, Libui::Control $control)`
 
 Inserts a new page into slot $before and places the widget $control inside it.
 
